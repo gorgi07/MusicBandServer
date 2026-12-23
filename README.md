@@ -1,4 +1,4 @@
-# Music Band Collection · Lab 7
+# MusicBandServer
 
 Многопользовательское клиент-серверное приложение на Java для управления коллекцией музыкальных групп. Консольные клиенты подключаются к TCP-серверу, который выполняет команды, проверяет владельцев записей и сохраняет данные в PostgreSQL.
 
@@ -21,8 +21,8 @@
 Понадобятся JDK 21 и PostgreSQL. Gradle Wrapper скачает Gradle 8.10 и зависимости при первом запуске.
 
 ```bash
-git clone https://github.com/gorgi07/lab_ee_7.git
-cd lab_ee_7/java-labs-lab7
+git clone https://github.com/gorgi07/MusicBandServer.git
+cd MusicBandServer/java-labs-lab7
 bash gradlew client server
 ```
 
